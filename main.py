@@ -1,4 +1,3 @@
-
 import asyncio
 import os
 from config import BOT_TOKEN, OWNER_ID
@@ -65,3 +64,4 @@ async def main():
 
 if __name__ == "__main__":
     asyncio.run(main())
+
