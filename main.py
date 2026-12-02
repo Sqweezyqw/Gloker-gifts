@@ -1,7 +1,7 @@
 
 import asyncio
 import os
-
+from config import BOT_TOKEN, OWNER_ID
 from aiogram import Bot, Dispatcher, F
 from aiogram.filters import CommandStart
 from aiogram.types import (
